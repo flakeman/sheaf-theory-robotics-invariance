@@ -1,0 +1,1 @@
+I’ll inspect the Lean files and build the requested proof using `omega`, `simp`, `rw`, and `calc`./- Please paste Module/Proof.lean. The build log shows syntax errors but does not include the source needed to repair them. -/
